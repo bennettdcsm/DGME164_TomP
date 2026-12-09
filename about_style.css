@@ -1,0 +1,180 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    background-image: url(Kredulian-Gradiant.jpg);
+    min-width: 0rem;
+    width: auto;
+}
+a:link {
+    color: #0F151D;
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+    color: #C0C0C0;
+}
+a:hover {
+    text-decoration: none;
+    color: #8C00BF;
+}
+a:active {
+    text-decoration: none;
+    color: #FFFAFA;
+}
+h1 {
+    font-size: 28pt;
+    color: #0F151D;
+    border-style: solid;
+    border-color: #0F1515;
+    background-color: #0F151D;
+    display: table;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    max-width: 0em;
+    max-height: 0em;
+    min-height: 0em;
+    height: 0em;
+    width: 0em;
+    min-width: 0em;
+}
+h2  {
+    font-size: 26pt;
+  
+   
+}
+h3 {
+    font-size: 22pt;
+    color: #8C00BF;
+}
+h4 {
+    font-size: 20pt;
+    color: #FFD700;
+}
+h5 {
+    font-size: 18pt;
+    color: #C0C0C0;
+}
+h6 {
+    font-size: 16pt;
+    color: #FFFAFA;
+}
+
+
+/* General Page Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    background-color: #333;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+main h1 {
+    text-align: center;
+}
+
+/* Two-Column Grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+/* Left Column */
+.about-text {
+    font-size: 18px;
+}
+
+.about-text h2 {
+    margin-top: 0;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #FFFAFA;
+    background-color: #0F151D;
+}
+
+/* Right Column */
+.about-image {
+    margin: 0;
+    text-align: center;
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 650px;
+    height: auto;
+    display: block;
+}
+
+.about-image figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* Bottom Links */
+.bottom-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+}
+
+/* Responsive Grid */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        margin: 0 auto;
+    }
+}
