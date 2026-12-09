@@ -1,0 +1,144 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    background-image: url(../Kredulian-Gradiant.jpg);
+    background-repeat: repeat;
+}
+a:link {
+    color: #075477;
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+    color: #2E2462;
+}
+a:hover {
+    text-decoration: none;
+    color: #079BBB;
+}
+a:active {
+    text-decoration: none;
+    color: #51645C;
+}
+h1 {
+    font-size: 24pt;
+    color: #13B8CE;
+}
+h2 {
+    font-size: 22pt;
+    color: #C0C0C0;
+}
+h3 {
+    font-size: 20pt;
+    color: #8C00BF;
+}
+h4 {
+    font-size: 18pt;
+    color: #FF8C00;
+}
+h5 {
+    font-size: 16pt;
+    color: #0F151D;
+}
+h6 {
+    font-size: 14pt;
+    color: #FFFAFA;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    background-color: #333;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Two Column Grid */
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Left Column */
+.welcome-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.welcome-text h2 {
+    margin-top: 0;
+}
+
+/* Right Column */
+.welcome-image {
+    margin: 0;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.welcome-image figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    color: #8C00BF;
+}
+
+div.scroll-container {
+  background-color: #333;
+  overflow: auto;
+  white-space: nowrap;
+  padding: 10px;
+}
+
+div.scroll-container img {
+  padding: 10px;
+}
+
+
