@@ -1,0 +1,125 @@
+@charset "utf-8";
+/* CSS Document */
+
+body {
+    background-image: url(../Kredulian-Gradiant.jpg);
+    background-repeat: repeat;
+}
+a:link {
+    color: #FFFAFA;
+    text-decoration: none;
+}
+a:visited {
+    text-decoration: none;
+    color: #708090;
+}
+a:hover {
+    text-decoration: none;
+    color: #165578;
+}
+a:active {
+    text-decoration: none;
+    color: #FFFAFA;
+}
+h1 {
+    color: #376F91;
+}
+h2 {
+    color: #FFD700;
+}
+h3 {
+    color: #8C00BF;
+}
+h4 {
+    color: #FF8C00;
+}
+h5 {
+    color: #0F151D;
+}
+h6 {
+    color: #FFFAFA;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Navigation */
+.main-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 15px;
+    background-color: #333;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.main-nav a:hover {
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Two Column Grid */
+.welcome-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    align-items: start;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Left Column */
+.welcome-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.welcome-text h2 {
+    margin-top: 0;
+}
+
+/* Right Column */
+.welcome-image {
+    margin: 0;
+}
+
+.welcome-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.welcome-image figcaption {
+    margin-top: 10px;
+    font-size: 14px;
+    font-style: italic;
+    text-align: center;
+    color: #8C00BF;
+}
