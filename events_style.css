@@ -6,7 +6,7 @@ body {
 }
 h1 {
     font-size: 24pt;
-    color: #0F151D;
+    color: #FFFAFA;
 }
 h2 {
     font-size: 22pt;
@@ -29,7 +29,7 @@ h6 {
     color: #FFFAFA;
 }
 a:link {
-    color: #0F151D;
+    color: #FFFAFA;
     text-decoration: none;
 }
 a:visited {
@@ -38,11 +38,11 @@ a:visited {
 }
 a:hover {
     text-decoration: none;
-    color: #0F151D;
+    color: #FFFAFA;
 }
 a:active {
     text-decoration: none;
-    color: #C0C0C0;
+    color: #fffafa;
 }
 
 /* General Styles */
@@ -118,8 +118,9 @@ h1, h2 {
     padding: 25px;
     border: 1px solid #ccc;
     border-radius: 8px;
-    background-color: #f5f5f5;
+    background-color: #0F151D;
     text-align: center;
+    color: #FFFAFA;
 }
 
 .event-item h3 {
@@ -130,7 +131,7 @@ h1, h2 {
 
 .event-item p {
     font-size: 16px;
-    color: #444;
+    color: #fffafa;
 }
 
 /* Upcoming Events */
@@ -176,4 +177,3 @@ footer {
         grid-template-columns: 1fr;
     }
 }
-
